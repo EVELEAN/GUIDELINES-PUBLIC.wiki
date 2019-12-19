@@ -4,7 +4,9 @@ Connect in ssh to your machine launched with Evelean AMI, using your own key pai
 
 Remember user is **ubuntu**
 
-Verify you configured correctly your aws security group, letting access in ssh to your IP address
+Verify you configured correctly your aws security group, letting access in ssh to your IP address, and at least HTTP for future access to your web site
+
+
 
 ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com
 
