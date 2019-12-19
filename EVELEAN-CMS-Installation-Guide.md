@@ -1,12 +1,12 @@
 # Install Evelean Client
 
-Connect in ssh to your machine launched with Evelean AMI, using your own key pairs or creating a new one
+_Connect in ssh to your machine launched with Evelean AMI, using your own key pairs or creating a new one_
 
-Remember user is **ubuntu**
+_Remember user is **ubuntu**_
 
-Verify you configured correctly your aws **security group**, giving access in ssh to your IP address, as well as HTTP and HTTPS for future access to your web site.
+_Verify you configured correctly your aws **security group**, giving access in ssh to your IP address, as well as HTTP and HTTPS for future access to your web site._
 
-Example of ssh connexion request
+_Example of ssh connexion request_
 `ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com`
 
 
@@ -20,23 +20,23 @@ _Launch the bootstrap script_
 
 `sudo ./configure.sh`
 
-**API URL: the api server your client shall be bootstrapped to, by default https://api3.evelean.com**
+**API URL:** _the api server your client shall be bootstrapped to, by default https://api3.evelean.com_
 
-**Property Name: any given name for your site**
+**Property Name:** any given name for your site**
 
-**Property URL: the URL of the site you intend to build with Evelean CMS (https://www.mydomain.com)**
+**Property URL:** the URL of the site you intend to build with Evelean CMS (https://www.mydomain.com)**
 
-**URL of the Dashboard: same as above (https://www.mydomain.com) **
+**URL of the Dashboard:** same as above (https://www.mydomain.com) **
 
-**Property language: fr, en, it, etc. You define here the primary language of your web site. Other languages can be activated later on**
+**Property language:** _fr, en, it, etc. You define here the primary language of your web site. Other languages can be activated later on_
 
-**admin_firstname = your first name**
+**admin_firstname:**  _your first name_
 
-**admin_lastname = your last name**
+**admin_lastname** = _your last name_
 
-**admin_email = your email**
+**admin_email:** = _your email_
 
-**admin_password = one password; remember you will later login to the CMS dashboard with admin/password**
+**admin_password:** _one password; remember you will later login to the CMS dashboard with admin/password_
 
 ## Verify the vhost configuration for https://www.mydomain.com
 
