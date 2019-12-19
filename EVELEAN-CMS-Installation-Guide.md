@@ -4,11 +4,13 @@ Connect in ssh to your machine launched with Evelean AMI, using your own key pai
 
 Remember user is **ubuntu**
 
-Verify you configured correctly your aws security group, letting access in ssh to your IP address, and at least HTTP for future access to your web site
+Verify you configured correctly your aws security group, giving access in ssh to your IP address, as well as HTTP and HTTPS for future access to your web site
 
+Example
+images.githubusercontent.com/45268214/71189142-9dfe4100-2282-11ea-8d69-c72e300475dd.png
 
-
-ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com
+Example of ssh connexion request
+`ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com`
 
 
 ## Bootstrap to EVELEAN API server
@@ -41,10 +43,46 @@ _Launch the bootstrap script_
 
 ## Verify the vhost configuration for https://www.mydomain.com
 
-_vhost file is located into /etc/apache2/sites-enabled/_ 
+_vhost file is located into /etc/apache2/sites-available/_ 
 
-## Map your DNS to your web site URL (https://www.mydomain.com)
+_file should be named as com.mydomain.www.conf_
 
-## Connect to your web site (https://www.mydomain.com)
+`vhost configuration example`
+`<VirtualHost *:80>`
+        `ServerName www.mydomain.com`
+
+	`Redirect / https://www.mydomain.com/`
+`</VirtualHost>`
+
+`<VirtualHost *:443>`
+        `ServerName www.mydomain.com`
+        `DocumentRoot /var/www/com.mydomain.www`
+
+        `<Directory /var/www/com.mydomain.www >`
+            `DirectoryIndex index.php`
+            `AllowOverride All`
+            `Order allow,deny`
+            `Allow from all`
+        `</Directory>`
+
+        `SSLEngine on`
+        `SSLCertificateFile /var/www/certificate/mydomain.com.crt`
+        `SSLCertificateKeyFile /var/www/certificate/mydomain.com.key`
+
+        `ErrorLog ${APACHE_LOG_DIR}/com.mydomain.www.error.log`
+        `CustomLog ${APACHE_LOG_DIR}/com.mydomain.www.access.log combined`
+
+        `php_value upload_max_filesize 20M`
+        `php_value post_max_size 20M`
+`</VirtualHost>`
+
+
+_a symbolic link to this file is created into /etc/apache2/sites-enabled/_
+
+## Map your DNS to your web site URL (http://www.mydomain.com)
+
+## Connect to your web site (http://www.mydomain.com)
+
+
 
 
