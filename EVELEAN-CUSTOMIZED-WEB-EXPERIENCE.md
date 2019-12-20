@@ -47,6 +47,9 @@ _Even dedicating specific templates to specific visitors_
 
 *** 
 
-_Plug Evelean technology to you **distant** web site and **manage** full **content** as well as brand new **forms**_
+## Use Evelean technology on your distant web site
+
+_Evelean platform can easily be connected to your own web site, using a simple tag, in order to fully **manage** your **content** as well as creating brand new **forms**_
+
 ![Capture d’écran 2019-12-20 à 16 46 59](https://user-images.githubusercontent.com/45268214/71266294-6954bd00-2348-11ea-8ced-b9bf9bbc75bd.png)
 ***
