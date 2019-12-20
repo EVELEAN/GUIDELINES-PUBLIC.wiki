@@ -58,4 +58,10 @@ _Understand heat map, content per content and at the **segment** level!_
 ![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71259855-a8c7dd00-2339-11ea-87a2-94b737e8ae60.png)
 ***
 
+_Get statistics on your forms and identify blocking fields_
+
+![Capture d’écran 2019-12-20 à 15 10 45](https://user-images.githubusercontent.com/45268214/71260364-fc86f600-233a-11ea-8b21-a229d2bcd5e7.png)
+***
+
+
 
