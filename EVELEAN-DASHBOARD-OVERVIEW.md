@@ -15,16 +15,6 @@ _It also provides regular CMS functionality for creating and managing content on
 ***
 ## Product Overview
 
-### Why understand the behavior of your audience is key
-
-_understand who connect to your web site, and what is the behavior of your visitors, will help you create content that best addresses customer expectations_
-
-![Capture d’écran 2019-12-20 à 19 41 25](https://user-images.githubusercontent.com/45268214/71283525-cc524e00-2360-11ea-9808-eb6b7fe87d50.png)
-
-
-
-
-
 ### Traffic Segment Overview
 
 ![Capture d’écran 2019-12-20 à 14 10 17](https://user-images.githubusercontent.com/45268214/71256973-b4fc6c00-2332-11ea-8762-98df23402cff.png)
