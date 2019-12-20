@@ -20,7 +20,7 @@ _2) **Instructions to deploying Evelean platform against your existing web site,
 
 _yet to be published!_
 
-_3) **Evelean Dashboard User Guide**_
+_3) **Evelean Dashboard Overview**_
 
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
 
