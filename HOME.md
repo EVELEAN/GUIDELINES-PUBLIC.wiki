@@ -12,8 +12,10 @@ _It also provides **regular CMS functionality** for managing and customizing con
 ***
 
 _**You will find in this guide**:_
-_0) **Evelean segmentation principles**_
 
+_0) **Evelean AI segmentation principles**_
+
+_https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-AI-SEGMENTATION-PRINCIPLES_
 
 _1) **Evelean Dashboard Overview**_
 
