@@ -1,4 +1,4 @@
-![](https://drive.google.com/a/evelean.com/file/d/1HoEan071nWXsu_h7uZwQeqbeKtfvS6aw/view?usp=sharing)
+![](![](https://drive.google.com/a/evelean.com/file/d/1HoEan071nWXsu_h7uZwQeqbeKtfvS6aw/view?usp=sharing))
 
 _Boost your digital marketing efficiency through machine learning._
 
