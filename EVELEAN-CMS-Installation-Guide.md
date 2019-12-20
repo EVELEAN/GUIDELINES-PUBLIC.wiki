@@ -45,11 +45,13 @@ _vhost file is located into /etc/apache2/sites-available/_
 
 _file should be named as com.mydomain.www.conf_
 
-`vhost configuration example`
+_vhost configuration example_
 
 `<VirtualHost *:80>`
+
         `ServerName www.mydomain.com`
 	`Redirect / https://www.mydomain.com/`
+
 `</VirtualHost>`
 
 `<VirtualHost *:443>`
