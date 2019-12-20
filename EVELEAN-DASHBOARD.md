@@ -1,3 +1,5 @@
+![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
+
 # HOW TO USE THE EVELEAN DASHBOARD
 
 ## Introduction
