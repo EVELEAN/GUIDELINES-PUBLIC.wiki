@@ -1,3 +1,5 @@
+![](https://drive.google.com/a/evelean.com/file/d/1HoEan071nWXsu_h7uZwQeqbeKtfvS6aw/view?usp=sharing)
+
 _Boost your digital marketing efficiency through machine learning._
 
 _Evelean is a Content Intelligence solution for the digital environment, proposed as a SAAS platform._
@@ -6,7 +8,7 @@ _In Evelean the artificial intelligence will allow you to Classify visitors , Pe
 
 _Evelean Dashboard gives access to multiple analysis features, including traffic classification, adherence between segments and content, heat map view per segment, leads qualification, etc._
 
-_It also provides regular CMS functionality for creating and managing content on your web site._
+_It also provides regular CMS functionality for managing and customizing content on your web site._
 
 _You will find in this guide:_
 
@@ -16,8 +18,17 @@ _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--
 _2) Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image_
 _yet to be published!_
 
-3) Evelean Dashboard User Guide
+_3) Evelean Dashboard User Guide_
+_https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
 
+_4) Miscellaneous considerations on Evelean AI engine to build your own specific classification algorithm_
+_yet to be published!_
+
+_For any support related inquiry:_
+_support@evelean.com_
+
+_For any additional inquiry:_
+_sales@evelean.com_
 
 
 
