@@ -15,6 +15,10 @@ _It also provides regular CMS functionality for creating and managing content on
 ***
 ## Product Overview
 
+### Why understand the behavior of your audience is key
+
+
+
 ### Traffic Segment Overview
 
 ![Capture d’écran 2019-12-20 à 14 10 17](https://user-images.githubusercontent.com/45268214/71256973-b4fc6c00-2332-11ea-8762-98df23402cff.png)
