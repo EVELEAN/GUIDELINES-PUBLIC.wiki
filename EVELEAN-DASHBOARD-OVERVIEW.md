@@ -27,17 +27,17 @@ _Evelean provides real time traffic analysis, spread upon various visitor **segm
 ![Capture d’écran 2019-12-20 à 14 13 56](https://user-images.githubusercontent.com/45268214/71257085-115f8b80-2333-11ea-93ee-a26c203c27a8.png)
 
 ***
-_Best or worst **content** from a **traffic** of **conversion** point fo view is displayed_
+_Best or worst **content** from a **traffic** of **conversion** point fo view is highlighted_
 
 ![Capture d’écran 2019-12-20 à 14 21 15](https://user-images.githubusercontent.com/45268214/71257458-0d803900-2334-11ea-9620-dc2b20642036.png)
 
 ***
-_Evelean adapts to any sectors, such as Automotive for instance_
+_Evelean adapts to any sectors, such as **Automotive** for instance_
 
 ![Capture d’écran 2019-12-20 à 14 27 59](https://user-images.githubusercontent.com/45268214/71257826-fdb52480-2334-11ea-83d6-409846fd5b20.png)
 
 ***
-_In the retail sector, being able to identify best sellers per customer segment is key !_
+_In the **Retail** sector, being able to identify best sellers per customer segment is key !_
 
 ![Capture d’écran 2019-12-20 à 14 29 57](https://user-images.githubusercontent.com/45268214/71258050-8cc23c80-2335-11ea-92d1-8f7bb4a25476.png)
 
