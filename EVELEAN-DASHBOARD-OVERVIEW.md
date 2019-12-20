@@ -14,6 +14,8 @@ _It also provides regular CMS functionality for creating and managing content on
 
 ## Product Overview
 
+### Traffic Segment Overview
+
 ![Capture d’écran 2019-12-20 à 14 10 17](https://user-images.githubusercontent.com/45268214/71256973-b4fc6c00-2332-11ea-8762-98df23402cff.png)
 
 _Evelean provides real time traffic analysis, spread upon various visitor **segments_**
@@ -23,3 +25,17 @@ _Evelean provides real time traffic analysis, spread upon various visitor **segm
 _Best or worst **content** from a **traffic** of **conversion** point fo view is displayed_
 
 ![Capture d’écran 2019-12-20 à 14 21 15](https://user-images.githubusercontent.com/45268214/71257458-0d803900-2334-11ea-9620-dc2b20642036.png)
+
+_Evelean adapts to any sectors, such as Automotive for instance_
+
+![Capture d’écran 2019-12-20 à 14 27 59](https://user-images.githubusercontent.com/45268214/71257826-fdb52480-2334-11ea-83d6-409846fd5b20.png)
+
+_In the retail sector, being able to identify best sellers per customer segment is key !_
+
+![Capture d’écran 2019-12-20 à 14 29 57](https://user-images.githubusercontent.com/45268214/71258050-8cc23c80-2335-11ea-92d1-8f7bb4a25476.png)
+
+### Behavior per Segment
+
+_Evelean provides in depth analysis for a given segment_
+
+![Capture d’écran 2019-12-20 à 14 35 27](https://user-images.githubusercontent.com/45268214/71258296-1c67eb00-2336-11ea-9bc9-c453e21a93e4.png)
