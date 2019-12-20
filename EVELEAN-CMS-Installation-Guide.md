@@ -89,6 +89,8 @@ _a symbolic link to this file is created into /etc/apache2/sites-enabled/_
 
 ## Connect to your web site (https://www.mydomain.com)
 
+_For accessing the dashboard: https://www.mydomain.com/login_
+
 
 
 
