@@ -1,4 +1,4 @@
-
+![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
 
 _Boost your digital marketing efficiency through machine learning._
 
@@ -16,18 +16,23 @@ _1) Instructions for setting up your Evelean based web site, using AWS cloud and
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--WITH-AWS_
 
 _2) Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image_
+
 _yet to be published!_
 
 _3) Evelean Dashboard User Guide_
+
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
 
 _4) Miscellaneous considerations on Evelean AI engine to build your own specific classification algorithm_
+
 _yet to be published!_
 
 _For any support related inquiry:_
+
 _support@evelean.com_
 
 _For any additional inquiry:_
+
 _sales@evelean.com_
 
 
