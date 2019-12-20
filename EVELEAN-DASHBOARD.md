@@ -7,7 +7,7 @@ _Evelean is a Content Intelligence solution for the digital environment, propose
 
 _In Evelean the artificial intelligence will allow you to Classify visitors , Personalize content, Optimize engagement and leads generation._
 
-_Evelean Dashboard gives access to multiple analysis features, including traffic classification, adherence between segments and content, heat map view per segment, leads qualification, etc. _
+_Evelean Dashboard gives access to multiple analysis features, including traffic classification, adherence between segments and content, heat map view per segment, leads qualification, etc._
 
 _It also provides regular CMS functionality for creating and managing content on your web site._
 
