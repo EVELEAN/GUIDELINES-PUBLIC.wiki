@@ -1,8 +1,8 @@
 ![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
 
-_Boost your digital marketing efficiency through machine learning._
+_**Boost your digital marketing efficiency through machine learning**._
 
-_Evelean is a Content Intelligence solution for the digital environment, proposed as a SAAS platform._
+_**Evelean is a Content Intelligence solution for the digital environment, proposed as a SAAS platform**._
 
 _In Evelean the artificial intelligence will allow you to Classify visitors , Personalize content, Optimize engagement and leads generation._
 
@@ -10,24 +10,24 @@ _Evelean Dashboard gives access to multiple analysis features, including traffic
 
 _It also provides regular CMS functionality for managing and customizing content on your web site._
 
-_You will find in this guide:_
+_**You will find in this guide**:_
 
-_1) Instructions for setting up your Evelean based web site, using AWS cloud and a standard Amazon Machine Image_
+_1) **Instructions for setting up your Evelean based web site, using AWS cloud and a standard Amazon Machine Image**_
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--WITH-AWS_
 
-_2) Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image_
+_2) **Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image**_
 
 _yet to be published!_
 
-_3) Evelean Dashboard User Guide_
+_3) **Evelean Dashboard User Guide**_
 
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
 
-_4) Miscellaneous considerations on Evelean AI engine to build your own specific classification algorithm_
+_4) **Miscellaneous considerations on Evelean AI engine to build your own specific classification algorithm**_
 
 _yet to be published!_
 
-_For any support related inquiry:_
+_**For any support related inquiry**:_
 
 _support@evelean.com_
 
