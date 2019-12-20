@@ -22,7 +22,7 @@ _It also provides regular CMS functionality for creating and managing content on
 
 ***
 
-_Evelean provides real time traffic analysis, spread upon various visitor **segments_**
+_Evelean provides real time traffic analysis, spread upon various visitor **segments**_
 
 ![Capture d’écran 2019-12-20 à 14 13 56](https://user-images.githubusercontent.com/45268214/71257085-115f8b80-2333-11ea-93ee-a26c203c27a8.png)
 
@@ -54,19 +54,28 @@ _Per content analysis, for understanding **engagement** and **conversion** behav
 ![Capture d’écran 2019-12-20 à 14 51 15](https://user-images.githubusercontent.com/45268214/71259235-44584e00-2338-11ea-9e93-b8a582b73969.png)
 
 ***
-_Understand heat map, content per content and at the **segment** level_
+
+_Per **touchpoint** analysis, for understanding which forms are best converting_
+
+![Capture d’écran 2019-12-20 à 16 36 17](https://user-images.githubusercontent.com/45268214/71265657-f9920280-2346-11ea-9feb-44ff70ad5a28.png)
+
+***
+
+_Leads **classification** and **qualification**, for optimizing activity of your sales team_
+
+![Capture d’écran 2019-12-20 à 16 40 08](https://user-images.githubusercontent.com/45268214/71265857-72915a00-2347-11ea-97c8-e4d0c9ac3b26.png)
+
+***
+
+_Understand **heat map**, content per content and at the **segment** level_
 
 ![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71261059-b29f0f80-233c-11ea-8d84-8768b54d88e0.png)
 ***
 
-_Get statistics on your forms and identify blocking fields_
+_Get statistics on your **forms** and identify blocking fields_
 
 ![Capture d’écran 2019-12-20 à 15 10 45](https://user-images.githubusercontent.com/45268214/71260364-fc86f600-233a-11ea-8b21-a229d2bcd5e7.png)
 ***
-
-Leads analysis
-
-Touchpoint analysis
 
 
 
