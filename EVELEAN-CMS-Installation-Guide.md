@@ -7,6 +7,7 @@ _Remember user is **ubuntu**_
 _Verify you configured correctly your aws **security group**, giving access in ssh to your IP address, as well as HTTP and HTTPS for future access to your web site._
 
 _Example of ssh connexion request_
+
 `ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com`
 
 
@@ -45,13 +46,14 @@ _vhost file is located into /etc/apache2/sites-available/_
 _file should be named as com.mydomain.www.conf_
 
 `vhost configuration example`
+
 `<VirtualHost *:80>`
         `ServerName www.mydomain.com`
-
 	`Redirect / https://www.mydomain.com/`
 `</VirtualHost>`
 
 `<VirtualHost *:443>`
+
         `ServerName www.mydomain.com`
         `DocumentRoot /var/www/com.mydomain.www`
 
@@ -76,9 +78,9 @@ _file should be named as com.mydomain.www.conf_
 
 _a symbolic link to this file is created into /etc/apache2/sites-enabled/_
 
-## Map your DNS to your web site URL (http://www.mydomain.com)
+## Map your DNS to your web site URL (https://www.mydomain.com)
 
-## Connect to your web site (http://www.mydomain.com)
+## Connect to your web site (https://www.mydomain.com)
 
 
 
