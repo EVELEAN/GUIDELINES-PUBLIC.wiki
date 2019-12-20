@@ -1,6 +1,6 @@
-# HOW TO USE EVELEAN DASHBOARD
+# HOW TO USE THE EVELEAN DASHBOARD
 
-## INTRODUCTION
+## Introduction
 _Boost your digital marketing efficiency through machine learning._
 
 _Evelean is a Content Intelligence solution for the digital environment, proposed as a SAAS platform._
@@ -12,7 +12,7 @@ _Evelean Dashboard gives access to multiple analysis features, including traffic
 _It also provides regular CMS functionality for creating and managing content on your web site._
 
 
-## Connect to Evelean Dashboard
+## Connect to the Evelean Dashboard
 
 _In the followings, we assume your web site is https://mydomain.com_
 
