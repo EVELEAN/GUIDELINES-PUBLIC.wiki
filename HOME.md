@@ -15,7 +15,7 @@ _**You will find in this guide**:_
 
 _1) **Evelean Dashboard Overview**_
 
-_https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
+_https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-DASHBOARD-OVERVIEW_
 
 _2) **Evelean Customized Web Experience**_
 
