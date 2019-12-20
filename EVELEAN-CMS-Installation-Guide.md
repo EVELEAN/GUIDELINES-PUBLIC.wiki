@@ -56,14 +56,19 @@ _vhost configuration example_
 `</VirtualHost>`
 
 `<VirtualHost *:443>`
+
         `ServerName www.mydomain.com`
+
         `DocumentRoot /var/www/com.mydomain.www`
 
+
         `<Directory /var/www/com.mydomain.www >`
+
             `DirectoryIndex index.php`
             `AllowOverride All`
             `Order allow,deny`
             `Allow from all`
+
         `</Directory>`
 
         `SSLEngine on`
