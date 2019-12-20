@@ -28,11 +28,11 @@ _4) **Miscellaneous considerations on Evelean AI engine to build your own specif
 
 _yet to be published!_
 
-_**For any support related inquiry**:_
+_5) **For any support related inquiry**:_
 
 _support@evelean.com_
 
-_For any additional inquiry:_
+_6) **For any additional inquiry**:_
 
 _sales@evelean.com_
 
