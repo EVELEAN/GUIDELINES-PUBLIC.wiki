@@ -41,7 +41,7 @@ _with Evelean, you virtually have infinite options of customization. Using vario
 _Leveraging from different media or call to action depending upon the audience ..._
 ![Capture d’écran 2019-12-20 à 15 51 18](https://user-images.githubusercontent.com/45268214/71262707-a5841f80-2340-11ea-8317-866815f7faf8.png)
 ***
-_Even dedicating specific templates to specific visitors
+_Even dedicating specific templates to specific visitors_
 
 ![Capture d’écran 2019-12-20 à 15 48 24](https://user-images.githubusercontent.com/45268214/71262519-3dcdd480-2340-11ea-9eed-c55d6ebede8f.png)
 
