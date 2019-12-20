@@ -48,9 +48,13 @@ _file should be named as com.mydomain.www.conf_
 _vhost configuration example_
 
 `<VirtualHost *:80>`
+
         `ServerName www.mydomain.com`
+
         `Redirect / https://www.mydomain.com/`
+
 `</VirtualHost>`
+
 `<VirtualHost *:443>`
         `ServerName www.mydomain.com`
         `DocumentRoot /var/www/com.mydomain.www`
