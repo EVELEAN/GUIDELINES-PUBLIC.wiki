@@ -22,11 +22,11 @@ _Launch the bootstrap script_
 
 **API URL:** _the api server your client shall be bootstrapped to, by default https://api3.evelean.com_
 
-**Property Name:** any given name for your site**
+**Property Name:** _any given name for your site_
 
-**Property URL:** the URL of the site you intend to build with Evelean CMS (https://www.mydomain.com)**
+**Property URL:** _the URL of the site you intend to build with Evelean CMS (https://www.mydomain.com)_
 
-**URL of the Dashboard:** same as above (https://www.mydomain.com) **
+**URL of the Dashboard:** _same as above (https://www.mydomain.com)_
 
 **Property language:** _fr, en, it, etc. You define here the primary language of your web site. Other languages can be activated later on_
 
