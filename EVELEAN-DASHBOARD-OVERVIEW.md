@@ -1,4 +1,5 @@
 ![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
+***
 
 ## Introduction
 _Boost your digital marketing efficiency through machine learning._
@@ -53,9 +54,9 @@ _Per content analysis, for understanding **engagement** and **conversion** behav
 ![Capture d’écran 2019-12-20 à 14 51 15](https://user-images.githubusercontent.com/45268214/71259235-44584e00-2338-11ea-9e93-b8a582b73969.png)
 
 ***
-_Understand heat map, content per content and at the **segment** level!_
+_Understand heat map, content per content and at the **segment** level_
 
-![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71259855-a8c7dd00-2339-11ea-87a2-94b737e8ae60.png)
+![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71261059-b29f0f80-233c-11ea-8d84-8768b54d88e0.png)
 ***
 
 _Get statistics on your forms and identify blocking fields_
