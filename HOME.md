@@ -13,6 +13,7 @@ _It also provides regular CMS functionality for managing and customizing content
 _**You will find in this guide**:_
 
 _1) **Instructions for setting up your Evelean based web site, using AWS cloud and a standard Amazon Machine Image**_
+
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--WITH-AWS_
 
 _2) **Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image**_
