@@ -24,9 +24,9 @@ _3) **Evelean Dashboard Overview**_
 
 _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-DASHBOARD_
 
-_4) **Miscellaneous considerations on Evelean AI engine to build your own specific classification algorithm**_
+_4) **Evelean Customized Web Experience**_
 
-_yet to be published!_
+
 
 _5) **For any support related inquiry**:_
 
