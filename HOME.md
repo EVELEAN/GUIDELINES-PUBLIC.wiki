@@ -4,11 +4,11 @@ _**Boost your digital marketing efficiency through machine learning**._
 
 _**Evelean is a Content Intelligence solution for the digital environment, proposed as a SAAS platform**._
 
-_In Evelean the artificial intelligence will allow you to Classify visitors , Personalize content, Optimize engagement and leads generation._
+_In Evelean the artificial intelligence will allow you to **Classify** visitors , **Personalize** content, **Optimize** engagement and leads generation._
 
-_Evelean Dashboard gives access to multiple analysis features, including traffic classification, adherence between segments and content, heat map view per segment, leads qualification, etc._
+_Evelean **Dashboard** gives access to multiple **performances analysis features**, including traffic classification, adherence between segments and content, heat map view per segment, leads qualification, etc._
 
-_It also provides regular CMS functionality for managing and customizing content on your web site._
+_It also provides **regular CMS functionality** for managing and customizing content on your web site._
 
 _**You will find in this guide**:_
 
