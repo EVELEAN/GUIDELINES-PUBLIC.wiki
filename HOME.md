@@ -8,11 +8,17 @@ _Evelean Dashboard gives access to multiple analysis features, including traffic
 
 _It also provides regular CMS functionality for creating and managing content on your web site._
 
-_You will find in this guide_
+_You will find in this guide:_
 
-_Instructions for setting up your Evelean platform, using standard an Amazon Machine Image_
+_1) Instructions for setting up your Evelean based web site, using AWS cloud and a standard Amazon Machine Image_
+_https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--WITH-AWS_
 
-_
+_2) Instructions to deploying Evelean platform against your existing web site, using AWS cloud and a standard Amazon Machine Image_
+_yet to be published!_
+
+3) Evelean Dashboard User Guide
+
+
 
 
 
