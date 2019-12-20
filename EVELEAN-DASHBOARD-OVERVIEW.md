@@ -64,5 +64,9 @@ _Get statistics on your forms and identify blocking fields_
 ![Capture d’écran 2019-12-20 à 15 10 45](https://user-images.githubusercontent.com/45268214/71260364-fc86f600-233a-11ea-8b21-a229d2bcd5e7.png)
 ***
 
+Leads analysis
+
+Touchpoint analysis
+
 
 
