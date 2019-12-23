@@ -1,14 +1,14 @@
 ![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
 ***
 
-## Why understand the behavior of your audience is key
+## Why understand the behavior of your audience is key ?
 
 _Understand who connect to your web site, and what is the behavior of your visitors, will help you create content that best meets customer expectations_
 
 ![Capture d’écran 2019-12-20 à 20 02 10](https://user-images.githubusercontent.com/45268214/71284720-a9756900-2363-11ea-91ec-1b5608df3c31.png)
 ***
 
-## Why customer segmentation gives much better results?
+## Why customer segmentation gives much better results ?
 
 _Traditional performances analysis tools work at the global audience level, which in essence provides results based upon averaged data._
 
