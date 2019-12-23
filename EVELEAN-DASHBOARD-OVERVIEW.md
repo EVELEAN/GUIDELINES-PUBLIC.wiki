@@ -58,6 +58,8 @@ _Evelean provides in depth **analysis** for a given **segment** at any point of 
 ***
 _Per content analysis, for understanding **engagement** and **conversion** behaviors_
 
+_For a given product, you may discover specific clusters very **favorable** from a conversion point of view, whereas others are only generating traffic, with poor **leads generation**_
+
 ![Capture d’écran 2019-12-20 à 14 51 15](https://user-images.githubusercontent.com/45268214/71259235-44584e00-2338-11ea-9e93-b8a582b73969.png)
 
 ***
