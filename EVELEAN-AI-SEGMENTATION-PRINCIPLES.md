@@ -30,7 +30,7 @@ _Evelean can also propose specific classification methods, using on demand AI al
 
 ***
 ## Evelean performances analysis dashboard
-_you want to see how it looks within Evelean Dashboad ?_
+_you want to see how it looks like within Evelean Dashboad ?_
 
 _https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-DASHBOARD-OVERVIEW_
 
