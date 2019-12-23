@@ -31,18 +31,14 @@ _https://github.com/EVELEAN/GUIDELINES-CMS/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--
 
 
 ***
-_**For any support related inquiry**:_
 
-_support@evelean.com_
-***
+_**For any inquiry**:_
 
-_**For any additional inquiry**:_
-
-_sales@evelean.com_
+www.evelean.com
 
 ***
 
-Also consult our commercial brochure [there](https://drive.google.com/open?id=1iSjhtW11m2zKe7hDwHlF8sWS4AuOKu7C)
+
 
 
 
