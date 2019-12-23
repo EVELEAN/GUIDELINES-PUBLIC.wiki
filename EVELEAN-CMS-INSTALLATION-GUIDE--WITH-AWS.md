@@ -49,7 +49,7 @@ _Launch the bootstrap script_
 **admin_password:** _one password; remember you will later login to the CMS dashboard with admin/password_
 
 ***
-## Verify the vhost configuration for https://www.mydomain.com
+## Verify the vhost configuration
 
 _vhost file is located into /etc/apache2/sites-available/_ 
 
