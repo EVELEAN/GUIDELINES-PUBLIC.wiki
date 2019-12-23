@@ -81,23 +81,23 @@ _**Leads** can be exported in various formats or automatically pushed into your 
 
 _Understand **Heat Maps**, content per content and at the **segment** level_
 
-_Because all visitors do not behave the same way, see how various clusters interact with your content_
+_Because all visitors do not behave the same way, see how various **clusters** interact with your **content**_
 
 ![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71261059-b29f0f80-233c-11ea-8d84-8768b54d88e0.png)
 ***
 
 _Get statistics on your **forms** and identify road blocks_
 
-_By designing more effective forms, leads generation will soar up !_
+_By designing more **effective** forms, leads generation will soar up !_
 
 ![Capture d’écran 2019-12-20 à 15 10 45](https://user-images.githubusercontent.com/45268214/71260364-fc86f600-233a-11ea-8b21-a229d2bcd5e7.png)
 ***
 
 ## Create Web Customer Experience
 
-_You have now understood customer behavior, content by content, product by product, cluster by cluster_
+_You have now understood customer **behavior**, content by content, product by product, cluster by cluster_
 
-_It is time to build your own Customer Experience, proposing the right content, with the best granularity, and in line with your visitors expectations !_
+_It is time to build your own **Customer Experience**, proposing the right content, with the best **granularity**, and in line with your visitors expectations !_
 
 _https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-CUSTOMIZED-WEB-EXPERIENCE_
 
