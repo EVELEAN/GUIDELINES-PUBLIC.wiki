@@ -1,3 +1,6 @@
+![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
+***
+
 ## Why understand the behavior of your audience is key
 
 _Understand who connect to your web site, and what is the behavior of your visitors, will help you create content that best meets customer expectations_
