@@ -13,9 +13,8 @@ _Evelean Dashboard gives access to multiple analysis features, including traffic
 _It also provides regular CMS functionality for creating and managing content on your web site._
 
 ***
-## Product Overview
 
-### Traffic Segment Overview
+## Traffic Segmentation Overview
 _Evelean provides real time traffic analysis, spread upon various visitor **segments** for any period of time_
 
 ![Capture d’écran 2019-12-20 à 14 10 17](https://user-images.githubusercontent.com/45268214/71256973-b4fc6c00-2332-11ea-8762-98df23402cff.png)
@@ -49,7 +48,7 @@ _The **dashboard** also gives you a view of less effective **items**, for you to
 ![Capture d’écran 2019-12-20 à 14 29 57](https://user-images.githubusercontent.com/45268214/71258050-8cc23c80-2335-11ea-92d1-8f7bb4a25476.png)
 
 ***
-### Behavior per Segment or per Content
+## Visitors Behavior per Segment or per Content
 
 _Evelean provides in depth **analysis** for a given **segment** at any point of time, highlighting traffic and conversion statistics_
 
