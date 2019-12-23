@@ -30,7 +30,7 @@ _In retail industry, capacity to propose the right **product**, with the right *
 ![Capture d’écran 2019-12-20 à 15 34 16](https://user-images.githubusercontent.com/45268214/71261660-39082100-233e-11ea-891d-252d8c1b2054.png)
 
 ***
-### Machine learning can help you understand adherence between your audience and your offering
+### Machine learning can help you understand adherence between your **audience** and your **offering**
 
 _Using its **AI engine**, Evelean detects best products or best articles for each segment, and then displays in **real time** content accordingly_
 
@@ -39,16 +39,16 @@ _Using its **AI engine**, Evelean detects best products or best articles for eac
 ***
 ### Understand the multiple possible variations of content promotion on your web site
 
-_with Evelean, you virtually have infinite options of customization. Using various Tiles ...._
+_with Evelean, you virtually have infinite options of **customization**. Using various **Tiles** ...._
 
 ![Capture d’écran 2019-12-20 à 15 47 25](https://user-images.githubusercontent.com/45268214/71262472-1971f800-2340-11ea-9813-3de0f4d9aa51.png)
 
 ***
 
-_... leveraging from different media or call-to-action depending upon the audience ..._
+_... leveraging from different **media** or **call-to-action** depending upon the audience ..._
 ![Capture d’écran 2019-12-20 à 15 51 18](https://user-images.githubusercontent.com/45268214/71262707-a5841f80-2340-11ea-8317-866815f7faf8.png)
 ***
-_....even dedicating specific templates to specific visitors_
+_....even dedicating specific articles **templates** to specific visitors_
 
 ![Capture d’écran 2019-12-20 à 15 48 24](https://user-images.githubusercontent.com/45268214/71262519-3dcdd480-2340-11ea-9eed-c55d6ebede8f.png)
 
@@ -56,9 +56,15 @@ _....even dedicating specific templates to specific visitors_
 
 ## Use Evelean technology on your distant web site
 
-_Evelean platform can easily be connected to your own web site, using a simple tag, in order to analyse your audience, create custom **content** as well as defining brand new **forms**_
+_Evelean platform can easily be connected to your own web site, using one **single tag**, in order to analyse your **audience**, create custom **content** as well as defining brand new **forms**_
 
 _also see https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-DASHBOARD-OVERVIEW_
 
 ![Capture d’écran 2019-12-20 à 16 46 59](https://user-images.githubusercontent.com/45268214/71266294-6954bd00-2348-11ea-8ced-b9bf9bbc75bd.png)
 ***
+
+## Install and test Evelean now
+
+_See our technical documentation to install and use Evelean_
+
+
