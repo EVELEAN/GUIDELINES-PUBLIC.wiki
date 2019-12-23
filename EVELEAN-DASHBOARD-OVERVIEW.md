@@ -66,25 +66,40 @@ _For a given product, you may discover specific clusters very **favorable** from
 
 _Per **touchpoint** analysis, for understanding which forms are best converting_
 
+_This is also a convenient way to **A/B test** your call-to-actions and improve your **leads generation**_
+
 ![Capture d’écran 2019-12-20 à 16 36 17](https://user-images.githubusercontent.com/45268214/71265657-f9920280-2346-11ea-9feb-44ff70ad5a28.png)
 
 ***
 
-_Leads **classification** and **qualification**, for optimizing activity of your sales team_
+_Leads **classification** and **qualification**, for improving the efficiency of your sales team_
+
+_**Leads** can be exported in various formats or automatically pushed into your **CRM**, through Evelean standard connectors_
 
 ![Capture d’écran 2019-12-20 à 16 40 08](https://user-images.githubusercontent.com/45268214/71265857-72915a00-2347-11ea-97c8-e4d0c9ac3b26.png)
 
 ***
 
-_Understand **heat map**, content per content and at the **segment** level_
+_Understand **Heat Maps**, content per content and at the **segment** level_
+
+_Because all visitors do not behave the same way, see how various clusters interact with your content_
 
 ![Capture d’écran 2019-12-20 à 15 00 35](https://user-images.githubusercontent.com/45268214/71261059-b29f0f80-233c-11ea-8d84-8768b54d88e0.png)
 ***
 
-_Get statistics on your **forms** and identify blocking fields_
+_Get statistics on your **forms** and identify road blocks_
+
+_By designing more effective forms, leads generation will soar up !_
 
 ![Capture d’écran 2019-12-20 à 15 10 45](https://user-images.githubusercontent.com/45268214/71260364-fc86f600-233a-11ea-8b21-a229d2bcd5e7.png)
 ***
+
+## Create Web Customer Experience
+
+_You have now understood customer behavior, content by content, product by product, cluster by cluster_
+
+_It is time to build your own Customer Experience, proposing the right content, with the best granularity, and in line with your visitors expectations !_
+
 
 
 
