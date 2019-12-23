@@ -1,5 +1,12 @@
 ![Rosso Negativo](https://user-images.githubusercontent.com/45268214/71253706-ebcd8480-2328-11ea-8880-70cdfd66bb20.png)
 
+# Introduction
+_Evelean service under AWS is in final stage of testing and provisioning_
+
+_please visit us at www.evelean.com and be the first to install your first Intelligent Content Marketing platform !_
+
+***
+
 # Install Evelean Client
 
 _Connect in ssh to your machine launched with Evelean AMI, using your own key pairs or creating a new one_
@@ -12,7 +19,7 @@ _Example of ssh connexion request_
 
 `ssh -i "mykeypair.pem" ubuntu@ec2-15-186-149-170.eu-west-3.compute.amazonaws.com`
 
-
+***
 ## Bootstrap to EVELEAN API server
 
 _Go to the configuration directory_
@@ -41,6 +48,7 @@ _Launch the bootstrap script_
 
 **admin_password:** _one password; remember you will later login to the CMS dashboard with admin/password_
 
+***
 ## Verify the vhost configuration for https://www.mydomain.com
 
 _vhost file is located into /etc/apache2/sites-available/_ 
@@ -87,8 +95,9 @@ _vhost configuration example_
 
 _a symbolic link to this file is created into /etc/apache2/sites-enabled/_
 
+***
 ## Map your DNS to your web site URL (https://www.mydomain.com)
-
+***
 ## Connect to your web site (https://www.mydomain.com)
 
 _For accessing the dashboard: https://www.mydomain.com/login_
