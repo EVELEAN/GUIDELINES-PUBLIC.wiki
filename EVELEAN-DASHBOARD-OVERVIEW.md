@@ -100,6 +100,8 @@ _You have now understood customer behavior, content by content, product by produ
 
 _It is time to build your own Customer Experience, proposing the right content, with the best granularity, and in line with your visitors expectations !_
 
+_https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-CUSTOMIZED-WEB-EXPERIENCE_
+
 
 
 
