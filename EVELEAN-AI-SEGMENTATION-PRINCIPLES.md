@@ -1,6 +1,3 @@
-# EVELEAN SEGMENTATION PRINCIPLES
-***
-
 ## Why understand the behavior of your audience is key
 
 _Understand who connect to your web site, and what is the behavior of your visitors, will help you create content that best meets customer expectations_
