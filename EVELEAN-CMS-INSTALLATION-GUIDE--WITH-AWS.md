@@ -96,11 +96,14 @@ _vhost configuration example_
 _a symbolic link to this file is created into /etc/apache2/sites-enabled/_
 
 ***
-## Map your DNS to your web site URL (https://www.mydomain.com)
-***
-## Connect to your web site (https://www.mydomain.com)
+## Map your DNS to your web site URL
 
-_For accessing the dashboard: https://www.mydomain.com/login_
+_https://www.mydomain.com_
+
+***
+## Connect to your web site 
+
+_For accessing the Evelean Dashboard: https://www.mydomain.com/login_
 
 
 
