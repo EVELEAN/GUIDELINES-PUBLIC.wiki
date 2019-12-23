@@ -67,4 +67,6 @@ _also see https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-DASHBOARD-OV
 
 _See our technical documentation to install and use Evelean_
 
+_https://github.com/EVELEAN/GUIDELINES-PUBLIC/wiki/EVELEAN-CMS-INSTALLATION-GUIDE--WITH-AWS_
+
 
